@@ -257,7 +257,7 @@ python manage.py runserver
 
 
 ## OUTPUT:
-<img width="1917" height="1005" alt="Screenshot 2026-12-08 191718" src="https://github.com/user-attachments/assets/a7fd66be-5df0-48b5-b9db-4bce3e8e3e29" />
+<img width="1917" height="1061" alt="Screenshot 2026-12-08 191709" src="https://github.com/user-attachments/assets/b7ca312b-014b-43e7-973b-e7abb4c01b63" />
 
 
 
